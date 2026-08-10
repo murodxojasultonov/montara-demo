@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://murodxojasultonov.github.io/montara-demo/sitemap.xml
